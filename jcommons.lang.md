@@ -1,4 +1,4 @@
-# jcommons.lang
+# Java Common Libraries Extensions / Language Extensions
 
 Language extensions and utilities that are used quite often but not yet offered by common 3rd party libraries like Apache Commons Lang or Google Guava.
 
